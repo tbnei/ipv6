@@ -1,7 +1,7 @@
 
 
 ## 最新好用的机场推荐与节点分享
-[https://github.com/nayavikitha-hub/JiChangTuiJian](https://github.com/nayavikitha-hub/JiChangTuiJian)</br>
+[https://github.com/tbnei/JiChangTuiJian](https://github.com/tbnei/JiChangTuiJian)</br>
 
 
 <a id="ipv6"></a>
